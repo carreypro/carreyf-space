@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.carreyf.space/sitemap.xml
+Sitemap: https://bycarrey.com/sitemap.xml

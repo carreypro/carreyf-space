@@ -2,7 +2,7 @@
 
 Carrey 的个人主页与作品入口，使用原生 HTML、CSS 和 JavaScript 构建。
 
-线上地址：[carreyf.space](https://www.carreyf.space/)
+线上地址：[bycarrey.com](https://bycarrey.com/)
 
 ## 功能
 
